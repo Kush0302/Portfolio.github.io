@@ -443,16 +443,106 @@
     }
 
     /* ── RESPONSIVE ── */
-    @media (max-width: 640px) {
-      nav { padding: 16px 24px; }
-      #hero { padding: 0 24px 48px; }
-      .section-wrap { padding: 0 24px; }
-      .about-grid { grid-template-columns: 1fr; }
-      .project-row { grid-template-columns: 48px 1fr auto; gap: 0 16px; }
-      .project-row:hover { margin: 0 -24px; padding: 32px 24px; }
-      #contact { padding: 60px 24px; }
-      footer { padding: 20px 24px; }
-    }
+@media (max-width: 768px) {
+  nav { padding: 16px 24px; }
+
+  .nav-links { gap: 20px; }
+
+  #hero { padding: 0 24px 48px; }
+
+  .section-wrap { padding: 0 24px; }
+
+  .about-grid { grid-template-columns: 1fr; }
+
+  .project-row { 
+    grid-template-columns: 48px 1fr auto; 
+    gap: 0 16px; 
+  }
+
+  .project-row:hover { 
+    margin: 0 -24px; 
+    padding: 32px 24px; 
+  }
+
+  #contact { padding: 60px 24px; }
+
+  footer { 
+    padding: 20px 24px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .contact-links-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  nav {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-links { gap: 12px; }
+
+  .nav-links a { font-size: 9px; }
+
+  /* Hero */
+  #hero { padding: 0 16px 40px; }
+
+  .hero-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .section-wrap { padding: 0 16px; }
+
+  .about-cell { padding: 24px 16px; }
+
+  .about-stat { font-size: 36px; }
+
+  .project-row {
+    grid-template-columns: 40px 1fr auto;
+    gap: 0 10px;
+    padding: 20px 0;
+  }
+
+  .project-row:hover {
+    margin: 0 -16px;
+    padding: 20px 16px;
+  }
+
+  .project-row-tag { display: none; }
+
+  .skills-table td:first-child {
+    width: 120px;
+    font-size: 9px;
+  }
+
+  .skills-table td { padding: 14px 0; }
+
+  #contact { padding: 40px 16px; }
+
+  .contact-big {
+    font-size: clamp(28px, 8vw, 48px);
+  }
+
+  .contact-links-row {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+  }
+}
   </style>
 </head>
 <body>
